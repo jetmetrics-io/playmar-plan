@@ -355,7 +355,10 @@
   "NY-PURE": {
    "title": "New Year · Чистая игра",
    "game": "NY",
-   "type": "Чистая игра · игру делаем"
+   "type": "Чистая игра · игру делаем",
+   "file": "videos/NY-PURE.mp4?v=e9711ad0",
+   "poster": "posters/NY-PURE.jpg?v=e9711ad0",
+   "sec": 19.6
   },
   "NY-PLATES": {
    "title": "New Year · С плашками",
@@ -376,7 +379,10 @@
   "TEA-PLATES": {
    "title": "Tea Day · С плашками",
    "game": "TEA",
-   "type": "С плашками · игру делаем, сюжет выберем"
+   "type": "С плашками · игру делаем, сюжет выберем",
+   "file": "videos/TEA-PLATES.mp4?v=4e315cd0",
+   "poster": "posters/TEA-PLATES.jpg?v=4e315cd0",
+   "sec": 25.0
   },
   "SW-PURE": {
    "title": "Ugly Sweater · Чистая игра",
@@ -389,7 +395,10 @@
   "SW-PLATES": {
    "title": "Ugly Sweater · С плашками",
    "game": "SW",
-   "type": "С плашками · игру делаем, сюжет выберем"
+   "type": "С плашками · игру делаем, сюжет выберем",
+   "file": "videos/SW-PLATES.mp4?v=bcef2555",
+   "poster": "posters/SW-PLATES.jpg?v=bcef2555",
+   "sec": 25.0
   },
   "CQ-PURE": {
    "title": "Movie Day Quiz · Чистая игра",
@@ -1428,10 +1437,19 @@
     "tta"
    ],
    "notes": [
-    "24.11: по плану Кирилла и Дмитрия на 30.11–20.12 здесь Tea Day с плашками, в сам Международный день чая. Игру делаем. Идентификатор слота сохранён.",
+    "30.11: по просьбе Кирилла: Teacup Tower с плашками (Shorts 38, TEA-PLATES, 25 с), сюжет «Три игрока, три награды»: три телефона рядом, одна игра; двое роняют башню и сохраняют 5 и 8 предметов (10% и 15%), третий доносит 15 (20%). Подписи и пост LinkedIn — с его страницы превью.",
+    "Правда о продукте: играют боты самой игры (модели игроков из проверки баланса), не люди — в подписи и посте сказано. Цифры поста (23% / 46% / 31%) — из нашей симуляции 10 000 раундов. Суммы без валюты.",
     "Чистая игра этой игры выйдет пн 7.12.",
     "Раньше: слот под чистую игру (новая игра 7)."
-   ]
+   ],
+   "shortsTitle": "Three players, one tea game: 10%, 15% and 20% off, and nobody leaves without a code",
+   "hook": "Same Teacup Tower round, three different players: two drop the tower on the last stretch, one carries 15 pieces all the way.",
+   "body": "Every table locks in the height reached so far, so a fall only costs the pieces still on the tray. Five pieces earn 10% off a 35+ basket, eight earn 15% off 50+, twelve or more earn 20% off 70+. The players here are the game's own test bots, not people.",
+   "tag": "#gamification",
+   "linkedin": {
+    "status": "ready",
+    "text": "In a tea-stacking game we built, about half the test rounds end with the tower on the floor. Every one of them still wins a code.\n\nWatch one round played by three bots with different skill:\n\n1. The beginner banks 5 pieces, drops the rest on the last stretch and gets 10% off orders from 35.\n2. The middle player banks 8, drops the tower too and gets 15% from 50.\n3. The strong player carries 15 pieces to the third table and gets 20% from 70.\n\nTwo rules make this work.\n\nEach table locks in your height. A fall costs you the cups in your hands, not the ones already served.\n\nA bigger reward also means a bigger minimum order. The 20% code asks for twice the basket of the 10% one.\n\nIn our simulation of 10,000 rounds, about 23% reach the top reward, 46% the middle one and 31% get the base 10%. That split is set on purpose: if more than a quarter of real players hit the top, the rugs on the floor move closer to the tables.\n\nThe catch: these are bots, not people, and the minimum orders are examples until a shop sets its own.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nWhere do you draw the line between \"everyone wins\" and \"the best player wins more\"?"
+   }
   },
   {
    "id": "2026-12-16-NY-PURE",
@@ -1450,9 +1468,13 @@
     "li"
    ],
    "notes": [
-    "24.11: по плану Кирилла и Дмитрия на 30.11–20.12: New Year, чистая игра. Игру делаем.",
+    "30.11: по просьбе Кирилла: чистое прохождение Light Up Midnight (Shorts 37, NY-PURE, 19,6 с), только игра: старт → золотой салют → отсчёт и полночь → «Grand finale!», 3 012 очков, полный подарок → почта → NYE-TOP → Copy. Две склейки (раунд 40 с). Подписи — с его страницы превью; LinkedIn по желанию, текста нет.",
     "Версия с плашками выходит раньше, чт 10.12 (раскладка от 27.11)."
-   ]
+   ],
+   "shortsTitle": "Light Up Midnight: tap the fireworks as the rings close and hit 3,012 points by 00:00",
+   "hook": "A countdown game for the last night of the year: tap each firework the moment its ring closes, chain them into combos, and catch the golden one.",
+   "body": "The final 10 seconds score double and end with a midnight finale. Above 2,000 points the prize is a 250 g bag of coffee added to the order, above 1,200 an 80 g bag, below that a tasting sachet trio. The code appears after an email.",
+   "tag": "#happynewyear"
   },
   {
    "id": "2026-12-17-SLOT",
@@ -1469,10 +1491,19 @@
     "tta"
    ],
    "notes": [
-    "24.11: по плану Кирилла и Дмитрия на 30.11–20.12 здесь Ugly Sweater с плашками, накануне Ugly Sweater Day (пт 18.12). Игру делаем. Идентификатор слота сохранён.",
+    "30.11: по просьбе Кирилла: Knit the Ugliest Sweater с плашками (Shorts 39, SW-PLATES, 25 с), сюжет «Шеринг поднимает скидку»: свитер → фирменная карточка → почта, 15% → Copy the link → 20% → корзина со скидкой. Подписи и пост LinkedIn — с его страницы превью.",
+    "Правда о продукте: игра не проверяет, что ссылку правда отправили, бонус даётся за само действие — в посте так и сказано. Корзина нарисована под сюжет, суммы без валюты.",
     "Чистая игра этой игры выйдет ср 9.12.",
     "Раньше: слот под игру с плашками (новая игра 6)."
-   ]
+   ],
+   "shortsTitle": "Share your ugly sweater and get 20% instead of 15%: a holiday game that brings friends",
+   "hook": "Players knit a terrible Christmas sweater, get a branded card of it, and can raise their code from 15% to 20% by daring a friend.",
+   "body": "Every finished sweater gets 15% off one order, unlocked with an email. Sending the card or the link lifts it to 20%, and the link carries a share tag, so visits from friends can be counted.",
+   "tag": "#referralmarketing",
+   "linkedin": {
+    "status": "ready",
+    "text": "Most refer-a-friend offers ask people to bring a customer. This one asks them to send a silly picture.\n\nOur demo coffee brand runs a game for Ugly Sweater Day. You choose a knit, stick on deer, bells and tinsel, and hit Done when it looks bad enough.\n\nThen three things happen:\n\n1. Your sweater turns into a card with the brand on it and one line: \"Bet you can't knit a worse one.\"\n2. Enter an email and you get 15% off your next order. Marketing emails stay off unless you tick a box.\n3. Share the card, download it or copy the link, and the code jumps to 20%.\n\nThe friend gets a dare, not an ad. The link they open is tagged, so you can see how many visits came from a share.\n\nWhy the extra 5% is cheap: you only pay it to people who already finished the game and hold a code, and the card does the talking.\n\nHonest limits: this is only a demo, and the game can't check that the link was really sent, so the bonus comes the moment someone copies it. The codes are stand-ins, and every finished sweater wins, so pick a discount your margins can carry.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nTell me: what would make you forward a brand's picture to a friend?"
+   }
   },
   {
    "id": "2026-12-18-SLOT",
