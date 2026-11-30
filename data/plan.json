@@ -339,7 +339,10 @@
   "XM2-PURE": {
    "title": "Christmas 2 · Чистая игра",
    "game": "XM2",
-   "type": "Чистая игра · игру делаем"
+   "type": "Чистая игра · игру делаем",
+   "file": "videos/XM2-PURE.mp4?v=af495bc9",
+   "poster": "posters/XM2-PURE.jpg?v=af495bc9",
+   "sec": 20.36
   },
   "XM2-PLATES": {
    "title": "Christmas 2 · С плашками",
@@ -357,7 +360,10 @@
   "NY-PLATES": {
    "title": "New Year · С плашками",
    "game": "NY",
-   "type": "С плашками · игру делаем, сюжет выберем"
+   "type": "С плашками · игру делаем, сюжет выберем",
+   "file": "videos/NY-PLATES.mp4?v=1408d028",
+   "poster": "posters/NY-PLATES.jpg?v=1408d028",
+   "sec": 25.0
   },
   "TEA-PURE": {
    "title": "Tea Day · Чистая игра",
@@ -375,7 +381,10 @@
   "SW-PURE": {
    "title": "Ugly Sweater · Чистая игра",
    "game": "SW",
-   "type": "Чистая игра · игру делаем"
+   "type": "Чистая игра · игру делаем",
+   "file": "videos/SW-PURE.mp4?v=64d3bdba",
+   "poster": "posters/SW-PURE.jpg?v=64d3bdba",
+   "sec": 21.84
   },
   "SW-PLATES": {
    "title": "Ugly Sweater · С плашками",
@@ -1293,10 +1302,14 @@
     "li"
    ],
    "notes": [
-    "24.11: по плану Кирилла и Дмитрия на 30.11–20.12: Ugly Sweater, чистая игра: собери самый дурацкий свитер и отправь другу (Ugly Sweater Day, пт 18.12). Игру делаем. Слот перенесён с чт 10.12 на ср 9.12, идентификатор сохранён.",
+    "30.11: по просьбе Кирилла: чистое прохождение Knit the Ugliest Sweater (Shorts 34, SW-PURE, 21,8 с, без склеек): старт → автоигра самой игры: основа Classic red и 9 наклеек → «Gloriously ugly!» → почта → UGLY-PLAY 15% → Copy the link → бонус за шеринг, UGLY-SHARE 20%. Подписи — с его страницы превью; LinkedIn по желанию, текста нет.",
     "С плашками эта игра выйдет чт 17.12, накануне Ugly Sweater Day.",
     "Раньше: слот под игру с плашками (новая игра 5) на чт 10.12."
-   ]
+   ],
+   "shortsTitle": "Knit the ugliest Christmas sweater, then share it with a friend to lift your code to 20% off",
+   "hook": "An Ugly Sweater Day game: pick a base color, pile on reindeer, pom-poms, lights and tinsel, then press Done.",
+   "body": "Every finished sweater earns 15% off one order. The email box only unlocks the code, and news emails need a separate tick. Copy the link or send the card to a friend and the same code goes up to 20%.",
+   "tag": "#uglysweaterday"
   },
   {
    "id": "2026-12-01-SLOT",
@@ -1313,11 +1326,20 @@
     "tta"
    ],
    "notes": [
+    "30.11: по просьбе Кирилла: Light Up Midnight с плашками (Shorts 36, NY-PLATES, 25 с), сюжет «Окно на сайте собирает почту»: страница магазина → касание кнопки → игра нарезкой → полночь → почта, галочка новостей пустая → NYE-TOP → корзина с подарком. Подписи и пост LinkedIn — с его страницы превью.",
+    "Правда о продукте: игра открывается только по клику; почта пока хранится в браузере, коды — заглушки, Shop now передаёт код в ссылке — в посте так и сказано. Корзина нарисована под сюжет, суммы без валюты.",
     "27.11: по решению Кирилла перенесён со вт 1.12 на чт 10.12: новогоднюю игру ставим ближе к Новому году. Чистая игра этой игры выйдет ср 16.12. Идентификатор слота сохранён.",
-    "Игра готова: Light Up Midnight (v2 от 27.11). Ролик записываем.",
     "Раньше: пустой слот под чистую игру на тему января и Нового года.",
     "Раньше (24.11): вт 1.12."
-   ]
+   ],
+   "shortsTitle": "A New Year pop-up game: the email comes after people choose to play",
+   "hook": "A New Year's Eve game waits behind a small button on a shop page: light fireworks for 40 seconds, then type an email to see the gift code.",
+   "body": "Every player gets something: 2,000 points earn a full-size gift with the order, 1,200 a mini gift, and the rest a sample. The email only reveals the code. News and offers have their own tick box, which starts empty. The window never opens on its own.",
+   "tag": "#newyearseve",
+   "linkedin": {
+    "status": "ready",
+    "text": "Most email pop-ups open on their own. This one waits for a click.\n\nImagine an online coffee store we invented, with a small round button on its New Year page. Tapping it starts a 40-second game: light the fireworks while the clock runs to midnight.\n\nWhat the visitor sees:\n\n1. Nothing pops up by itself. The visitor taps the button or the little \"Play & win a gift\" note.\n2. Everyone gets a prize: 2,000 points mean a full-size gift with the order, 1,200 a mini gift, any score a sample.\n3. Their code is blurred out until they enter an email.\n4. Marketing consent sits in a separate checkbox. It starts unticked, and the code shows up either way.\n5. \"Shop now\" carries the code over in the link to the shop.\n\nWhy bother: people hand over an email because they want the gift they just won, not because a box covered the page.\n\nTo be clear, this is a demo. For now the address is saved only in the browser, the codes are fake, and going live means connecting your email tool with double opt-in. A gift on every order also has a cost, so pick point levels that fit your margins.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nHonest question: fewer emails that people chose to give, or more from a pop-up they had to close: which would you take?"
+   }
   },
   {
    "id": "2026-12-11-SLOT",
@@ -1378,14 +1400,18 @@
     "tta"
    ],
    "notes": [
-    "24.11: по плану Кирилла и Дмитрия на 30.11–20.12 здесь Christmas 2, чистая игра. Игру делаем. Идентификатор слота сохранён.",
+    "30.11: по просьбе Кирилла: чистое прохождение Catch the Christmas Gifts (Shorts 35, XM2-PURE, 20,4 с): старт → золотой подарок → уголёк → последние секунды → Time's up → «Top of the nice list!», CHRIST-TOP 20% → Copy. Три склейки (раунд 45 с). Подписи — с его страницы превью.",
     "Версия с плашками выходит раньше, вт 1.12 (раскладка от 27.11).",
     "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим.",
     "Раньше: слот под игру с плашками к 14 февраля."
    ],
    "expertPost": {
     "title": "How to make your year-end recap creative, not boring"
-   }
+   },
+   "shortsTitle": "Catch the Christmas gifts from Santa's sleigh: 640 points and a 20% code in 45 seconds",
+   "hook": "A Christmas Eve game: slide the stocking under the sleigh, grab gingerbread and candy canes, and dodge the coal.",
+   "body": "Golden gifts are worth 50 and a lump of coal costs a heart. A score of 630 or more gives 20% on a basket of 70+, 470 gives 15% on 50+, and the smallest prize, for any score, is 10% on 35+. If the basket falls a little short, the result screen names a small add-on.",
+   "tag": "#christmaseve"
   },
   {
    "id": "2026-12-15-SLOT",
