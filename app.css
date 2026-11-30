@@ -129,6 +129,8 @@ main { max-width: 1080px; margin: 0 auto; padding: 20px 24px 80px; }
 .pill.off { border-style: dashed; border-color: var(--line); color: var(--line-2); cursor: default; background: transparent; }
 .pill.off:hover { color: var(--line-2); border-color: var(--line); }
 .pill.done { background: var(--accent); border-color: var(--accent); color: #fff; }
+/* 30.11: залито в отложку (недели plan.json → queue) — светлая заливка и рамка цвета акцента */
+.pill.done.queued { background: var(--lilac-tint); border-color: var(--accent); color: var(--accent); }
 .pill.today { border-color: var(--today); color: var(--today); background: var(--today-tint); }
 .pill.late { border-color: var(--bad); color: var(--bad); background: var(--bad-tint); }
 .pill.unconfirmed { border-color: var(--line-2); color: var(--ink-2); background: #F2F0F6; }
@@ -149,6 +151,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 20px 24px 80px; }
 .ptab.on { color: var(--ink); border-bottom-color: var(--accent); }
 .dot { width: 8px; height: 8px; border: 1.5px solid var(--line-2); display: inline-block; }
 .dot.done { background: var(--accent); border-color: var(--accent); }
+.dot.done.queued { background: var(--lilac-tint); border-color: var(--accent); }
 .dot.late { border-color: var(--bad); background: var(--bad-tint); }
 .dot.today { border-color: var(--today); background: var(--today-tint); }
 .sh-body { padding: 16px 18px 28px; display: grid; gap: 16px; }
@@ -165,6 +168,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 20px 24px 80px; }
 .vid-actions { display: grid; gap: 8px; justify-items: start; }
 .note { border-left: 3px solid var(--lilac); padding: 8px 12px; background: var(--lilac-tint); font-size: 14px; }
 .note.warn { border-left-color: var(--today); background: var(--today-tint); }
+.note.queue { margin: 10px 0 0; border-left-color: var(--accent); }
 ul.rules { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }
 .status { border: 1.5px solid var(--ink); padding: 14px; display: grid; gap: 10px; }
 .status.done { border-color: var(--accent); background: var(--lilac-tint); }

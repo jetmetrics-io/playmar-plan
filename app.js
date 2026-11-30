@@ -3,6 +3,7 @@
    A static page on GitHub Pages, no sign-in: the plan, the videos and the covers sit next to it in data/
    (plan.json, videos/, posters/; build.py makes them). The page has noindex, nofollow.
    Ticks are kept in this browser only (localStorage): nobody else sees them.
+   Queue weeks (plan.json → queue, 30.11: 7–20.12): there a tick means «залито в отложку», not «выложено».
    Statistics screenshots go to a Yandex Cloud function (plan.statsApi) and on into a private bucket: uploading needs the
    code from Dmitry, kept in this browser; how many screenshots each post has is shared, everyone sees the same.
    The numbers are read off the screenshots by hand and come back as data/stats.json (Аналитика tab). */
@@ -64,6 +65,12 @@ const videoOf = (it) => (it.video ? S.plan.videos[it.video] : null);
 const isDone = (it, pid) => !!S.status[it.id]?.[pid]?.done;
 /* «Решил не выкладывать» (LinkedIn, с 19.11): та же отметка в браузере, только { skip: true } вместо { done: true } */
 const isSkipped = (it, pid) => !!S.status[it.id]?.[pid]?.skip;
+/* «Залито в отложку» (30.11): недели plan.json → queue [{from, to, text}] посты заливают в отложенные заранее; галочка в эти дни —
+   та же отметка { done: true } с пометкой queued: true. Экспертный пост LinkedIn по понедельникам отмечается как площадка 'xpost' */
+const queueOf = (it) => (S.plan.queue || []).find((q) => it.date >= q.from && it.date <= q.to) || null;
+const isQueued = (it, pid) => !!S.status[it.id]?.[pid]?.queued;
+const pname = (pid) => (pid === 'xpost' ? 'LinkedIn (экспертный пост)' : plat(pid).name);
+const xpostState = (it) => (it.expertPost.linkedin ? 'out' : isDone(it, 'xpost') ? (isQueued(it, 'xpost') ? 'queued' : 'done') : 'todo');
 const isSlot = (it) => it.kind === 'slot';
 /* LinkedIn по желанию у всех роликов (решение 19.11). В plan.json у роликов с плашками 'li' остаётся в platforms —
    это значит, что для ролика готовится полный текст поста (liPlanned); на странице LinkedIn переходит в optional */
@@ -151,8 +158,9 @@ function pillHTML(it, p) {
   if (st === 'opt' && isSlot(it)) return `<span class="pill opt slot" title="${esc(p.name)}: по желанию">${esc(p.short)}<i data-lucide="plus"></i></span>`;
   if (st === 'opt') return `<button class="pill opt" data-id="${esc(it.id)}" data-p="${p.id}" title="${esc(p.name)}: по желанию">${esc(p.short)}<i data-lucide="plus"></i></button>`;
   const dim = S.filter !== 'all' && S.filter !== p.id ? ' dim' : '';
-  const word = { done: 'выложено', skip: 'решили не выкладывать', today: 'сегодня', late: 'просрочено', todo: 'впереди', unconfirmed: 'ролик вышел; публикация на этой площадке не подтверждена' }[st];
-  return `<button class="pill ${st}${dim}" data-id="${esc(it.id)}" data-p="${p.id}" title="${esc(p.name)}: ${word}">${esc(p.short)}${ICON[st] ? `<i data-lucide="${ICON[st]}"></i>` : '<span style="height:14px"></span>'}</button>`;
+  const q = st === 'done' && isQueued(it, p.id), icon = q ? 'calendar-check' : ICON[st];
+  const word = q ? 'залито в отложку' : { done: 'выложено', skip: 'решили не выкладывать', today: 'сегодня', late: 'просрочено', todo: 'впереди', unconfirmed: 'ролик вышел; публикация на этой площадке не подтверждена' }[st];
+  return `<button class="pill ${st}${q ? ' queued' : ''}${dim}" data-id="${esc(it.id)}" data-p="${p.id}" title="${esc(p.name)}: ${word}">${esc(p.short)}${icon ? `<i data-lucide="${icon}"></i>` : '<span style="height:14px"></span>'}</button>`;
 }
 /* games of the nearest videos before and after: an empty slot needs a different game (rule: one game never twice in a row) */
 function neighbourGames(it) {
@@ -183,7 +191,7 @@ function cardHTML(it) {
   if (it.video) badges.push(`<span class="badge">${esc(it.video)}</span>`);
   if (it.memeReady) badges.push('<span class="badge ready">Мем готов</span>');   /* plan.json → memeReady: мем сделал Кирилл, картинка и текст у него (26.11) */
   if (it.copyStatus === 'draft') badges.push('<span class="badge notready">Подписи — черновик</span>');
-  if (it.expertPost) badges.push(`<span class="badge ${it.expertPost.linkedin ? 'ready' : 'notready'}">LinkedIn · ${it.expertPost.linkedin ? 'пост вышел' : 'экспертный пост'}</span>`);
+  if (it.expertPost) { const xs = xpostState(it); badges.push(`<span class="badge ${xs === 'todo' ? 'notready' : 'ready'}">LinkedIn · ${{ out: 'пост вышел', done: 'пост вышел', queued: 'пост в отложке', todo: 'экспертный пост' }[xs]}</span>`); }
   if (liWriting(it)) badges.push(`<span class="badge notready">${it.linkedin?.status === 'draft' ? 'LinkedIn — черновик' : 'Текст LinkedIn пишем'}</span>`);
   const hook = it.hook ? `<p class="hook">“${esc(it.shortsTitle && S.filter === 'yt' ? it.shortsTitle : it.hook)}”</p>` : it.memeReady ? '<p class="hook none">Картинка и текст поста у Кирилла</p>' : '<p class="hook none">Подпись появится вместе с роликом</p>';
   return `<article class="card${cls}" data-id="${esc(it.id)}" tabindex="0">
@@ -205,11 +213,11 @@ function nextHTML() {
   if (!up) {
     const reported = S.plan.items.find((it) => pids(it).some((p) => pState(it, p) === 'unconfirmed'));
     return reported ? `<div class="next" data-id="${esc(reported.id)}"><span class="lbl">Уточнить площадки</span><span class="what">Факт выхода ролика подтверждён, отметки по площадкам не заполнены.</span></div>`
-      : '<div class="next"><span class="lbl">Всё выложено</span><span class="what">Все посты плана отмечены.</span></div>';
+      : '<div class="next"><span class="lbl">Всё отмечено</span><span class="what">Все посты плана отмечены.</span></div>';
   }
   const todo = pids(up).filter((p) => ['today', 'todo'].includes(pState(up, p)));
   const loc = localTime(up.date);
-  return `<div class="next" data-id="${esc(up.id)}" data-p="${todo[0]}"><span class="lbl">${up.date === ukToday() ? 'Сегодня' : 'Дальше'}</span>
+  return `<div class="next" data-id="${esc(up.id)}" data-p="${todo[0]}"><span class="lbl">${up.date === ukToday() ? 'Сегодня' : 'Дальше'}${queueOf(up) ? ' · в отложку' : ''}</span>
     <span class="what">${fmtDate(up.date)}, ${esc(S.plan.time)} по Лондону${loc ? ` (${esc(loc)})` : ''} · ${esc(itemTitle(up))}</span>
     <span class="muted">${todo.map((p) => esc(lab(p))).join(', ')}</span></div>`;
 }
@@ -249,7 +257,8 @@ function renderPlan() {
       const cnt = (x) => (S.filter === 'all' ? x.platforms.length : +plats(x).includes(S.filter));
       const n = inWeek.filter((x) => !isSlot(x)).reduce((a, x) => a + cnt(x), 0);
       const e = inWeek.filter((x) => isSlot(x) && cnt(x)).length;
-      sink.push(`<div class="week"><h2>${esc(name)}</h2><span>${fmtDay(w)} – ${fmtDay(addDays(w, 6))} · ${n} ${plural(n, 'пост', 'поста', 'постов')}${e ? ` · ${e} ${plural(e, 'пустой слот', 'пустых слота', 'пустых слотов')}` : ''}</span></div>`);
+      const wq = (P.queue || []).some((q) => w <= q.to && addDays(w, 6) >= q.from);
+      sink.push(`<div class="week"><h2>${esc(name)}</h2><span>${fmtDay(w)} – ${fmtDay(addDays(w, 6))} · ${n} ${plural(n, 'пост', 'поста', 'постов')}${e ? ` · ${e} ${plural(e, 'пустой слот', 'пустых слота', 'пустых слотов')}` : ''}${wq ? ' · заливаем в отложку' : ''}</span></div>`);
     }
     sink.push(cardHTML(it)); prev = it;
   }
@@ -257,7 +266,8 @@ function renderPlan() {
       <p class="intro">${esc(P.summary)} Откройте день — там видео, подпись и хэштеги для каждой площадки. Пост вышел — отметьте площадку. Галочки хранятся только в этом браузере, поэтому открывайте план всегда в одном и том же.</p>
       <div class="progress"><b>${done} из ${total}</b><span class="muted">отмечено в этом браузере</span><div class="bar"><span style="width:${total ? (100 * done / total).toFixed(1) : 0}%"></span></div></div>
       ${work}
-      <div class="filters">${chips.join('')}<label class="toggle"><input type="checkbox" id="hideDone"${S.hideDone ? ' checked' : ''}> Скрыть выложенное</label><label class="toggle"><input type="checkbox" id="todoOnly"${S.todoOnly ? ' checked' : ''}> Только то, что нужно сделать</label></div>
+      ${(P.queue || []).filter((q) => q.to >= ukToday()).map((q) => `<div class="note queue">${esc(q.text)}</div>`).join('')}
+      <div class="filters">${chips.join('')}<label class="toggle"><input type="checkbox" id="hideDone"${S.hideDone ? ' checked' : ''}> Скрыть отмеченное</label><label class="toggle"><input type="checkbox" id="todoOnly"${S.todoOnly ? ' checked' : ''}> Только то, что нужно сделать</label></div>
       ${nextHTML()}
     </section>${pastHTML(past, items, curWeek)}${out.join('') || (past.length ? '' : '<p class="empty">С такими фильтрами ничего нет.</p>')}`;
   $('#pastWeeks')?.addEventListener('toggle', (e) => { S.pastOpen = e.target.open; });
@@ -875,6 +885,7 @@ function renderRules() {
       <span class="pill today">TT<i data-lucide="clock"></i></span> сегодня
       <span class="pill late">TT<i data-lucide="alert-triangle"></i></span> просрочено
       <span class="pill done">TT<i data-lucide="check"></i></span> выложено
+      <span class="pill done queued">TT<i data-lucide="calendar-check"></i></span> залито в отложку
       <span class="pill off">TT<span>—</span></span> в этот день не выходит
       <span class="pill slot">TT<i data-lucide="circle-dashed"></i></span> пустой слот: ролика пока нет
       <span class="pill opt">LI<i data-lucide="plus"></i></span> по желанию
@@ -914,8 +925,8 @@ function closeSheet() { S.sheet = null; $('#sheetWrap').hidden = true; document.
 function renderSheet() {
   const { id, pid } = S.sheet, it = itemById(id), v = videoOf(it), p = plat(pid), st = S.status[id]?.[pid];
   const loc = localTime(it.date);
-  const tabs = plats(it).map((q) => `<button class="ptab${q === pid ? ' on' : ''}" data-p="${q}"><span class="dot ${pState(it, q)}"></span>${esc(lab(q))}</button>`).join('')
-    + (it.expertPost ? `<button class="ptab${pid === 'xpost' ? ' on' : ''}" data-p="xpost"><span class="dot ${it.expertPost.linkedin ? 'done' : 'todo'}"></span>LinkedIn · пост</button>` : '');
+  const tabs = plats(it).map((q) => `<button class="ptab${q === pid ? ' on' : ''}" data-p="${q}"><span class="dot ${pState(it, q)}${pState(it, q) === 'done' && isQueued(it, q) ? ' queued' : ''}"></span>${esc(lab(q))}</button>`).join('')
+    + (it.expertPost ? `<button class="ptab${pid === 'xpost' ? ' on' : ''}" data-p="xpost"><span class="dot ${xpostState(it) === 'todo' ? 'todo' : 'done'}${xpostState(it) === 'queued' ? ' queued' : ''}"></span>LinkedIn · пост</button>` : '');
   if (pid === 'xpost') return renderExpert(it, tabs, loc);
   const parts = [];
   if (it.condition) parts.push(`<div class="blk"><div class="note warn">${esc(it.condition)}</div></div>`);
@@ -928,7 +939,7 @@ function renderSheet() {
       : `<div class="blk"><h4>Видео</h4><div class="note warn">${v && v.awaitingFile ? 'Файл ролика пока не добавлен в план. Перед публикацией получите оригинал команды и сверьте подписи с ним.' : 'Ролик ещё делаем. Он появится здесь, когда будет готов. Нет его в свой день — пропустите слот и напишите Дмитрию.'}</div></div>`);
   } else parts.push(it.memeReady ? '<div class="blk"><h4>Картинка</h4><div class="note">Мем готов: Кирилл сделал его сам. Картинка и текст поста у него.</div></div>'
     : '<div class="blk"><h4>Картинка</h4><div class="note warn">Картинка придёт вместе с текстом.</div></div>');
-  if (isOpt(it, pid) && !(st && (st.done || st.skip))) parts.push(`<div class="blk"><div class="note">${esc(p.name)} для этого ролика — по желанию. Выложили — отметьте ниже.${pid === 'li' ? ' Решили не выкладывать — тоже отметьте: кнопка «Решил не выкладывать».' : ''}</div></div>`);
+  if (isOpt(it, pid) && !(st && (st.done || st.skip))) parts.push(`<div class="blk"><div class="note">${esc(p.name)} для этого ролика — по желанию. ${queueOf(it) ? 'Залили в отложку' : 'Выложили'} — отметьте ниже.${pid === 'li' ? ' Решили не выкладывать — тоже отметьте: кнопка «Решил не выкладывать».' : ''}</div></div>`);
   const F = fields(it, pid);
   if (F) {
     if (it.copyStatus === 'draft') parts.push('<div class="blk"><div class="note warn">Подписи предварительные: они составлены по другой версии игры. Сверьте их с оригиналом этого ролика до публикации.</div></div>');
@@ -948,23 +959,7 @@ function renderSheet() {
   }
   if (it.notes && it.notes.length) parts.push(`<div class="blk"><h4>На этот день</h4>${it.notes.map((n) => `<div class="note">${esc(n)}</div>`).join('')}</div>`);
   parts.push(`<div class="blk"><h4>Перед публикацией в ${esc(p.name)}</h4><ul class="rules">${(S.plan.rules.platforms[pid] || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`);
-  if (st && st.done) {
-    const when = new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(st.at));
-    parts.push(`<div class="status done"><div class="who"><b>Выложено в ${esc(p.name)}</b> · отмечено ${esc(when)}</div>
-      ${st.url ? `<a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.url)}</a>` : '<span class="muted">Ссылку не сохранили.</span>'}
-      <div><button class="btn small" id="untick">Снять отметку</button></div></div>`);
-  } else if (st && st.skip) {
-    const when = new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(st.at));
-    parts.push(`<div class="status skip"><div class="who"><b>Решили не выкладывать в ${esc(p.name)}</b> · отмечено ${esc(when)}</div>
-      <div><button class="btn small" id="untick">Снять отметку</button></div></div>`);
-  } else {
-    /* LinkedIn по желанию: кроме «Выложено» есть «Решил не выкладывать» */
-    const skipBtn = pid === 'li' ? `<button class="btn" id="skip"><i data-lucide="ban"></i>Решил не выкладывать</button>` : '';
-    parts.push(`<div class="status"><label class="who" for="postUrl"><b>Пост в ${esc(p.name)} вышел?</b> Вставьте ссылку на пост (можно без неё) и отметьте.${pid === 'li' ? ' Не будете выкладывать — отметьте и это.' : ''}</label>
-      <input id="postUrl" type="url" placeholder="https://…" autocomplete="off">
-      <div class="field-row" style="flex-wrap:wrap"><button class="btn primary" id="tick"><i data-lucide="check"></i>Выложено в ${esc(p.name)}</button>${skipBtn}</div>
-      <p class="muted keep">Галочки хранятся только в этом браузере.</p></div>`);
-  }
+  parts.push(tickHTML(it, pid));
   const stats = statsHTML(it, pid);
   if (stats) parts.push(stats);
   $('#sheet').innerHTML = `<div class="sh-head"><div class="sh-row"><div><span class="muted">${fmtDate(it.date)}, ${esc(S.plan.time)} по Лондону${loc ? ` · ${esc(loc)}` : ''}</span>
@@ -974,6 +969,26 @@ function renderSheet() {
   window.lucide && lucide.createIcons();
   if (v && v.poster) { const el = $('#poster'); el.style.backgroundImage = `url("${Data.url(v.poster)}")`; el.innerHTML = ''; }
   S.sheetFields = F;
+}
+
+/* the tick block of a day × platform (and of the Monday expert post, pid 'xpost'). In the queue weeks (plan.json → queue,
+   30.11: 7–20.12) the tick means «залито в отложку», not «выложено»: the same mark in this browser, with queued: true */
+function tickHTML(it, pid) {
+  const st = S.status[it.id]?.[pid], name = pname(pid), Q = queueOf(it);
+  const at = (s) => new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(s));
+  if (st && st.done) return `<div class="status done${st.queued ? ' queued' : ''}"><div class="who"><b>${st.queued ? `Залито в отложку · ${esc(name)}` : `Выложено в ${esc(name)}`}</b> · отмечено ${esc(at(st.at))}</div>
+      ${st.url ? `<a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.url)}</a>` : `<span class="muted">${st.queued ? `Пост стоит в очереди на ${esc(fmtDate(it.date))}, ${esc(S.plan.time)} по Лондону.` : 'Ссылку не сохранили.'}</span>`}
+      <div><button class="btn small" id="untick">Снять отметку</button></div></div>`;
+  if (st && st.skip) return `<div class="status skip"><div class="who"><b>Решили не выкладывать в ${esc(name)}</b> · отмечено ${esc(at(st.at))}</div>
+      <div><button class="btn small" id="untick">Снять отметку</button></div></div>`;
+  /* LinkedIn по желанию: кроме «Выложено» есть «Решил не выкладывать» */
+  const skipBtn = pid === 'li' ? `<button class="btn" id="skip"><i data-lucide="ban"></i>Решил не выкладывать</button>` : '';
+  const ask = Q ? `<b>Пост в ${esc(name)} залит в отложенные?</b> Поставьте его в очередь на ${esc(fmtDate(it.date))}, ${esc(S.plan.time)} по Лондону, и отметьте. Ссылку можно не вставлять.`
+    : `<b>Пост в ${esc(name)} вышел?</b> Вставьте ссылку на пост (можно без неё) и отметьте.`;
+  return `<div class="status"><label class="who" for="postUrl">${ask}${pid === 'li' ? ' Не будете выкладывать — отметьте и это.' : ''}</label>
+      <input id="postUrl" type="url" placeholder="https://…" autocomplete="off">
+      <div class="field-row" style="flex-wrap:wrap"><button class="btn primary" id="tick"><i data-lucide="${Q ? 'calendar-check' : 'check'}"></i>${Q ? `Залито в отложку · ${esc(name)}` : `Выложено в ${esc(name)}`}</button>${skipBtn}</div>
+      <p class="muted keep">Галочки хранятся только в этом браузере.</p></div>`;
 }
 
 /* LinkedIn on Mondays: Alex's expert post, not a video (plan.json → item.expertPost: title, linkedin, notion,
@@ -988,6 +1003,7 @@ function renderExpert(it, tabs, loc) {
   const F = x.text ? [{ label: 'Текст поста', text: x.text }] : null;
   if (F) parts.push(`<div class="blk"><h4>Текст поста<span class="cnt">${[...x.text].length} знаков</span></h4><div class="field big">${esc(x.text)}</div>
     <div class="field-row"><button class="btn small" data-copy="0"><i data-lucide="copy"></i>Скопировать текст поста</button></div></div>`);
+  if (!x.linkedin) parts.push(tickHTML(it, 'xpost'));
   parts.push('<div class="blk"><div class="note">По понедельникам в LinkedIn выходит экспертный пост Алекса, а не ролик.</div></div>');
   $('#sheet').innerHTML = `<div class="sh-head"><div class="sh-row"><div><span class="muted">${fmtDate(it.date)}, ${esc(S.plan.time)} по Лондону${loc ? ` · ${esc(loc)}` : ''}</span>
       <h3 id="sheetTitle">${esc(itemTitle(it))}</h3><span class="muted">${esc(gameLine(it))}</span></div>
@@ -998,15 +1014,15 @@ function renderExpert(it, tabs, loc) {
 }
 
 function mark(done) {
-  const { id, pid } = S.sheet, p = plat(pid);
-  if (!done && !confirm(`Снять отметку для ${p.name}?`)) return;
+  const { id, pid } = S.sheet, name = pname(pid), queued = done && !!queueOf(itemById(id));
+  if (!done && !confirm(`Снять отметку для ${name}?`)) return;
   const url = done ? ($('#postUrl')?.value || '').trim() : '';
   S.status = Data.save((st) => {
-    if (done) (st[id] = st[id] || {})[pid] = { done: true, at: new Date().toISOString(), ...(url ? { url } : {}) };
+    if (done) (st[id] = st[id] || {})[pid] = { done: true, at: new Date().toISOString(), ...(queued ? { queued: true } : {}), ...(url ? { url } : {}) };
     else if (st[id]) { delete st[id][pid]; if (!Object.keys(st[id]).length) delete st[id]; }
   });
   if (!S.kept) toast('Этот браузер не хранит галочки (приватное окно?). Они пропадут, когда закроете вкладку.', true);
-  else toast(done ? `Отмечено: ${p.name}` : `Отметка снята: ${p.name}`);
+  else toast(done ? (queued ? `В отложке: ${name}` : `Отмечено: ${name}`) : `Отметка снята: ${name}`);
   render(); if (S.sheet) renderSheet();
 }
 /* «Решил не выкладывать»: площадка по желанию закрыта без поста; снимается той же кнопкой «Снять отметку» */

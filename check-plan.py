@@ -52,6 +52,10 @@ def validate(plan, data_dir):
             errors.append(f'{ident}: заголовок Shorts длиннее 100 символов')
         if len((item.get('linkedin') or {}).get('text', '')) > 3000:
             errors.append(f'{ident}: текст LinkedIn длиннее 3000 символов')
+    for q in plan.get('queue', []):
+        f, t = q.get('from', ''), q.get('to', '')
+        if len(f) != 10 or len(t) != 10 or f > t or not q.get('text'):
+            errors.append(f'queue {f}–{t}: нужны даты from ≤ to (ГГГГ-ММ-ДД) и текст')
     for vid, video in videos.items():
         file_url = video.get('file')
         if not file_url:
