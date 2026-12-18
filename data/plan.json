@@ -1552,6 +1552,30 @@
    ]
   },
   {
+   "id": "2026-12-21-SLOT",
+   "date": "2026-12-21",
+   "kind": "slot",
+   "format": "pure",
+   "platforms": [
+    "yt",
+    "ig",
+    "fb",
+    "tt",
+    "tta"
+   ],
+   "notes": [
+    "18.12: ролика на этот день пока нет. По плану Кирилла здесь чистая игра Boxing Day (26.12), игру делаем.",
+    "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим."
+   ],
+   "expertPost": {
+    "title": "Which brand game mechanics bring customers back",
+    "preview": "https://claude.ai/artifact/WTYG8CNX66XUPof3tAY9ne",
+    "image": "posts/P-2026-12-21.jpg?v=421d3a46",
+    "file": "Post_2026-12-21_brand_game_mechanics.jpg",
+    "text": "I was looking for a simple way to explain how brand games work.\nThen I had a coffee and thought: that's it. Brand games are like coffee in a café.\n\nA free coffee day gets you a queue. Once.\nA stamp card brings people back, because there's a reward at the end.\n\nBrand game mechanics split the same way.\n\nOne-time spike:\n- Prize draw is like free coffee. People come for the prize. After the draw, why come back?\n- Discount wheel is like a 50% off coupon. Spin, grab the code, wait for the next deal.\n- One-off holiday game is like the Christmas special. Great week. No next step.\n\nBrings them back:\n- Streak is like your morning coffee. You come back every day so you don't break it.\n- Collection is like a stamp card. Every order adds a piece, and you want the full set.\n- Status is like \"The usual?\" Levels and perks pile up. Leaving means losing them.\n\nWe saw it in a ride-hailing app: missions got more new riders to their 4th ride. Literally a stamp card for every order.\n\nSpikes aren't bad. They bring reach. Just don't expect them to make loyal customers.\n\nBest of both: let the one-off game start the habit. Every prize draw player gets a promo code plus the first stamp of a collection."
+   }
+  },
+  {
    "id": "2026-12-22-CQ-PLATES",
    "date": "2026-12-22",
    "kind": "reel",
