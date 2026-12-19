@@ -105,7 +105,8 @@
   "TEA": "Tea Day · игра к Международному дню чая (15.12); рабочее название",
   "SW": "Ugly Sweater · собери самый дурацкий свитер и отправь другу, к Ugly Sweater Day (18.12); рабочее название",
   "CQ": "Movie Day Quiz · квизы по фильмам к Международному дню кино (28.12); рабочее название",
-  "NY2": "New Year 2 · вторая игра про Новый год; рабочее название"
+  "NY2": "New Year 2 · вторая игра про Новый год; рабочее название",
+  "BD": "Boxing Day · Higher or Lower: дороже или дешевле следующий товар, к распродаже 26.12 (демо-бренд SPORT FOR ALL)"
  },
  "videos": {
   "T-PURE": {
@@ -403,22 +404,34 @@
   "CQ-PURE": {
    "title": "Movie Day Quiz · Чистая игра",
    "game": "CQ",
-   "type": "Чистая игра · игру делаем"
+   "type": "Чистая игра · игру делаем",
+   "file": "videos/CQ-PURE.mp4?v=99da3ff1",
+   "poster": "posters/CQ-PURE.jpg?v=99da3ff1",
+   "sec": 19.36
   },
   "CQ-PLATES": {
    "title": "Movie Day Quiz · С плашками",
    "game": "CQ",
-   "type": "С плашками · игру делаем, сюжет выберем"
+   "type": "С плашками · игру делаем, сюжет выберем",
+   "file": "videos/CQ-PLATES.mp4?v=a1ab3a83",
+   "poster": "posters/CQ-PLATES.jpg?v=a1ab3a83",
+   "sec": 25.0
   },
   "NY2-PURE": {
    "title": "New Year 2 · Чистая игра",
    "game": "NY2",
-   "type": "Чистая игра · игру делаем"
+   "type": "Чистая игра · игру делаем",
+   "file": "videos/NY2-PURE.mp4?v=29e75e88",
+   "poster": "posters/NY2-PURE.jpg?v=29e75e88",
+   "sec": 17.6
   },
   "NY2-PLATES": {
    "title": "New Year 2 · С плашками",
    "game": "NY2",
-   "type": "С плашками · игру делаем, сюжет выберем"
+   "type": "С плашками · игру делаем, сюжет выберем",
+   "file": "videos/NY2-PLATES.mp4?v=4e101732",
+   "poster": "posters/NY2-PLATES.jpg?v=4e101732",
+   "sec": 25.0
   },
   "BF60-ANIM": {
    "title": "The 60 days after Black Friday · Неигровой ролик",
@@ -447,6 +460,27 @@
    "file": "videos/RECAP-ANIM.mp4?v=f60434cf",
    "poster": "posters/RECAP-ANIM.jpg?v=f60434cf",
    "sec": 40.0
+  },
+  "BD-PURE": {
+   "title": "Boxing Day · Чистая игра",
+   "game": "BD",
+   "type": "Чистая игра, без текста на экране",
+   "file": "videos/BD-PURE.mp4?v=43db6526",
+   "poster": "posters/BD-PURE.jpg?v=43db6526",
+   "sec": 22.6
+  },
+  "BD-PLATES": {
+   "title": "Boxing Day · С плашками",
+   "game": "BD",
+   "type": "С плашками · игра как витрина распродажи, видео делаем"
+  },
+  "YEAR-CUT": {
+   "title": "Игры года · Нарезка",
+   "type": "Нарезка всех наших игр года · видео делаем"
+  },
+  "CAFE-ANIM": {
+   "title": "Brand game mechanics that bring customers back · Неигровой ролик",
+   "type": "Неигровой ролик · оживший читшит поста 21.12 (кофейня), видео делаем"
   }
  },
  "pauses": [],
@@ -1554,7 +1588,7 @@
   {
    "id": "2026-12-21-SLOT",
    "date": "2026-12-21",
-   "kind": "slot",
+   "kind": "reel",
    "format": "pure",
    "platforms": [
     "yt",
@@ -1564,8 +1598,10 @@
     "tta"
    ],
    "notes": [
-    "18.12: ролика на этот день пока нет. По плану Кирилла здесь чистая игра Boxing Day (26.12), игру делаем.",
-    "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим."
+    "19.12: по просьбе Кирилла: чистое прохождение Boxing Day Higher or Lower (Shorts 42, BD-PURE, 22,6 с), только игра: старт → раунд 1 с промахом → одна склейка → конец раунда 3, пять из пяти, «20% off unlocked!» → чек «Deal genius!», почта → BOXING-TOP → Copy. Подписи — с его страницы превью.",
+    "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим.",
+    "Версия с плашками выйдет чт 24.12.",
+    "Раньше (18.12): ролика на этот день пока нет. По плану Кирилла здесь чистая игра Boxing Day (26.12), игру делаем."
    ],
    "expertPost": {
     "title": "Which brand game mechanics bring customers back",
@@ -1573,7 +1609,30 @@
     "image": "posts/P-2026-12-21.jpg?v=421d3a46",
     "file": "Post_2026-12-21_brand_game_mechanics.jpg",
     "text": "I was looking for a simple way to explain how brand games work.\nThen I had a coffee and thought: that's it. Brand games are like coffee in a café.\n\nA free coffee day gets you a queue. Once.\nA stamp card brings people back, because there's a reward at the end.\n\nBrand game mechanics split the same way.\n\nOne-time spike:\n- Prize draw is like free coffee. People come for the prize. After the draw, why come back?\n- Discount wheel is like a 50% off coupon. Spin, grab the code, wait for the next deal.\n- One-off holiday game is like the Christmas special. Great week. No next step.\n\nBrings them back:\n- Streak is like your morning coffee. You come back every day so you don't break it.\n- Collection is like a stamp card. Every order adds a piece, and you want the full set.\n- Status is like \"The usual?\" Levels and perks pile up. Leaving means losing them.\n\nWe saw it in a ride-hailing app: missions got more new riders to their 4th ride. Literally a stamp card for every order.\n\nSpikes aren't bad. They bring reach. Just don't expect them to make loyal customers.\n\nBest of both: let the one-off game start the habit. Every prize draw player gets a promo code plus the first stamp of a collection."
-   }
+   },
+   "video": "BD-PURE",
+   "shortsTitle": "Boxing Day sale game: is the next deal pricier or cheaper? Three rounds to 20% off",
+   "hook": "A Boxing Day popup that collects emails with a price guessing game: higher or lower, three short rounds.",
+   "body": "Seven right calls earn 15% off, eleven earn 20%, and nobody gets less than 10%. The code opens once a shopper types an address; the marketing tick box stays optional.",
+   "tag": "#boxingday"
+  },
+  {
+   "id": "2026-12-21-IG-XM2-PURE",
+   "date": "2026-12-21",
+   "kind": "reel",
+   "format": "pure",
+   "video": "XM2-PURE",
+   "platforms": [
+    "ig"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: перезалив только в Instagram @alex_playmar. 14.12 ролик не вышел в Instagram: аккаунт требовал верификацию, в Meta Business Suite «Не удалось опубликовать». На остальных площадках он уже вышел, туда не выкладываем.",
+    "Подписи — те же, что в его основной карточке."
+   ],
+   "shortsTitle": "Catch the Christmas gifts from Santa's sleigh: 640 points and a 20% code in 45 seconds",
+   "hook": "A Christmas Eve game: slide the stocking under the sleigh, grab gingerbread and candy canes, and dodge the coal.",
+   "body": "Golden gifts are worth 50 and a lump of coal costs a heart. A score of 630 or more gives 20% on a basket of 70+, 470 gives 15% on 50+, and the smallest prize, for any score, is 10% on 35+. If the basket falls a little short, the result screen names a small add-on.",
+   "tag": "#christmaseve"
   },
   {
    "id": "2026-12-22-CQ-PLATES",
@@ -1590,13 +1649,224 @@
     "tta"
    ],
    "notes": [
-    "24.11: по просьбе Кирилла поставлено заранее, даты уточним. Movie Day Quiz с плашками: квизы по фильмам к Международному дню кино (28.12). Игру делаем.",
-    "Чистая игра этой игры выйдет пн 28.12, в сам День кино."
+    "19.12: по просьбе Кирилла: Which Movie Genre Are You? с плашками (Shorts 44, CQ-PLATES, 25 с), сюжет «Квиз, который зовёт друзей»: магазин FRAPPE → окно квиза, шесть вопросов → Comedy, 250 бонусных баллов, CINEMA-PLAY → карточка жанра → чат друзей → билет друга, +100 баллов. Подписи и пост LinkedIn — с его страницы превью.",
+    "Правда о продукте: баллы игроку за каждого друга в игре пока «pending» (нужен сервер), поэтому в ролике и посте их не обещаем. Магазин и чат нарисованы под сюжет, бренд демо.",
+    "Чистая игра этой игры выйдет вт 29.12, на следующий день после Дня кино.",
+    "Раньше (24.11): по просьбе Кирилла поставлено заранее, даты уточним. Movie Day Quiz с плашками: квизы по фильмам к Международному дню кино (28.12). Игру делаем."
+   ],
+   "shortsTitle": "A genre quiz that turns players into referrals: the result card carries their link",
+   "hook": "The pop-up quiz ends in a card people actually post, and the link inside it gives each friend 100 points on arrival.",
+   "body": "Everyone who plays earns 250 points, the game draws the card itself, and the friend sees their bonus code on the very first screen. Demo brand; the points and codes work exactly as shown.",
+   "tag": "#referralmarketing",
+   "linkedin": {
+    "status": "ready",
+    "text": "A quiz result is the one thing people share without being asked.\n\n\"Which character are you\" posts filled feeds long before brands noticed. So we built one for cinema's birthday on December 28 and wired the sharing into it.\n\nThe shop in the video belongs to an invented coffee brand. The quiz is six picture questions: your seat, popcorn, drink, soundtrack, hero and ending. It opens in a pop-up from the shop page.\n\nHere is what each part does:\n\n1. Entry. One button on the shop page, no form before the first question.\n2. Nobody loses. Every genre gets 250 bonus points and a code.\n3. The card. The result turns into a 1080 x 1350 image that looks right in a story or a group chat.\n4. The link. It carries the player's referral code, so a friend who taps it starts with 100 points and a code of their own.\n\nA typical \"refer a friend\" offer wants people to sell your brand. A genre card lets them talk about themselves, and the brand comes along for the ride.\n\nThe limit: rewarding the player for each friend who plays needs a server that knows the friend played. Until that is connected, the game shows it as pending.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nPicture your last campaign ending in a card like this. Who would your customers send it to?"
+   }
+  },
+  {
+   "id": "2026-12-22-IG-MM-PLATES",
+   "date": "2026-12-22",
+   "kind": "reel",
+   "format": "plates",
+   "video": "MM-PLATES",
+   "platforms": [
+    "ig"
+   ],
+   "noLinkedIn": true,
+   "notes": [
+    "19.12: по просьбе Кирилла: перезалив только в Instagram @alex_playmar. 8.12 ролик не вышел в Instagram: аккаунт требовал верификацию, в Meta Business Suite «Не удалось опубликовать». На остальных площадках он уже вышел, туда не выкладываем.",
+    "Подписи — те же, что в его основной карточке."
+   ],
+   "shortsTitle": "A personal link, a Christmas mug and a 72-hour code: a win-back game for customers who went quiet",
+   "hook": "Lapsed customers get a personal link: the game says welcome back, unwraps a market mug and hands over a code.",
+   "body": "The code lasts 72 hours and is already applied when they open the shop. Collecting all six mugs on later visits takes it to 20%.",
+   "tag": "#winback"
+  },
+  {
+   "id": "2026-12-23-YEAR-CUT",
+   "date": "2026-12-23",
+   "kind": "reel",
+   "format": "nongame",
+   "video": "YEAR-CUT",
+   "platforms": [
+    "li",
+    "yt",
+    "ig",
+    "fb",
+    "tt",
+    "tta"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: нарезка всех наших игр года (сетка, как в ролике games_library_grid). Ролик делаем, подписи появятся с ним.",
+    "Среда: в LinkedIn — ролик недели.",
+    "Раньше (18.12) нарезка стояла на ср 30.12; 19.12 Кирилл поставил на 30.12 чистую игру New Year 2, ближе к празднику."
    ]
   },
   {
-   "id": "2026-12-23-NY2-PURE",
+   "id": "2026-12-23-IG-BUYERS-ANIM",
    "date": "2026-12-23",
+   "kind": "reel",
+   "format": "nongame",
+   "video": "BUYERS-ANIM",
+   "platforms": [
+    "ig"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: перезалив только в Instagram @alex_playmar. 11.12 ролик не вышел в Instagram: аккаунт требовал верификацию, в Meta Business Suite «Не удалось опубликовать». На остальных площадках он уже вышел, туда не выкладываем.",
+    "Подписи — те же, что в его основной карточке."
+   ],
+   "shortsTitle": "Black Friday buyer vs Christmas buyer: same checkout, different reward",
+   "hook": "Black Friday buyers and Christmas buyers check out on the same page. They need different rewards.",
+   "body": "The Deal Hunter waited all year for the price and buys for themselves. The Gift Giver buys for several people and cares about on-time delivery and easy returns. Reward the hunter with a personal category discount, a short-deadline code for order #2 and points for full-price orders. Reward the giver with service perks, points valid until next December and gift-date reminders.",
+   "tag": "#christmasshopping",
+   "cta": "The full breakdown: Alex Andro's post on LinkedIn"
+  },
+  {
+   "id": "2026-12-24-BD-PLATES",
+   "date": "2026-12-24",
+   "kind": "reel",
+   "format": "plates",
+   "video": "BD-PLATES",
+   "platforms": [
+    "li",
+    "yt",
+    "ig",
+    "fb",
+    "tt",
+    "tta"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: Boxing Day Higher or Lower с плашками, сюжет «Игра как витрина распродажи» (выбран Кириллом): каждый ход показывает товар распродажи со старой ценой, за одну игру — 16 товаров, в конце корзина с перчатками из игры и кодом 20 %. Ролик делаем, подписи и пост LinkedIn появятся с ним.",
+    "Чистая игра этой игры выходит пн 21.12."
+   ]
+  },
+  {
+   "id": "2026-12-25-CAFE-ANIM",
+   "date": "2026-12-25",
+   "kind": "reel",
+   "format": "nongame",
+   "video": "CAFE-ANIM",
+   "platforms": [
+    "li",
+    "yt",
+    "ig",
+    "fb",
+    "tt",
+    "tta"
+   ],
+   "notes": [
+    "19.12: по ритму недели (решение Кирилла 18.12): неигровой ролик — оживший читшит экспертного поста пн 21.12 «Which brand game mechanics bring customers back» (кофейня). Ролик делаем, подписи появятся с ним.",
+    "Пятница: неигровой ролик выходит и в LinkedIn, и на остальных площадках."
+   ]
+  },
+  {
+   "id": "2026-12-26-MEME",
+   "date": "2026-12-26",
+   "kind": "reel",
+   "format": "meme",
+   "title": "Мем для LinkedIn",
+   "platforms": [
+    "li"
+   ],
+   "notes": [
+    "19.12: по ритму недели (решение Кирилла 18.12): по субботам мем в LinkedIn. Мема пока нет."
+   ]
+  },
+  {
+   "id": "2026-12-26-IG-NY-PLATES",
+   "date": "2026-12-26",
+   "kind": "reel",
+   "format": "plates",
+   "video": "NY-PLATES",
+   "platforms": [
+    "ig"
+   ],
+   "noLinkedIn": true,
+   "notes": [
+    "19.12: по просьбе Кирилла: перезалив только в Instagram @alex_playmar. 10.12 ролик не вышел в Instagram: аккаунт требовал верификацию, в Meta Business Suite «Не удалось опубликовать». На остальных площадках он уже вышел, туда не выкладываем.",
+    "Подписи — те же, что в его основной карточке."
+   ],
+   "shortsTitle": "A New Year pop-up game: the email comes after people choose to play",
+   "hook": "A New Year's Eve game waits behind a small button on a shop page: light fireworks for 40 seconds, then type an email to see the gift code.",
+   "body": "Every player gets something: 2,000 points earn a full-size gift with the order, 1,200 a mini gift, and the rest a sample. The email only reveals the code. News and offers have their own tick box, which starts empty. The window never opens on its own.",
+   "tag": "#newyearseve"
+  },
+  {
+   "id": "2026-12-29-NY2-PLATES",
+   "date": "2026-12-28",
+   "kind": "reel",
+   "format": "plates",
+   "video": "NY2-PLATES",
+   "platforms": [
+    "yt",
+    "ig",
+    "fb",
+    "tt",
+    "tta"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: Santa's Presents с плашками (Shorts 41, NY2-PLATES, 25 с), сюжет «Подарок, который растит корзину»: корзина 52 → игра из корзины → полный подарок от 65 → добавка Fireside Mug 18 → корзина 70, подарок Free. Подписи — с его страницы превью.",
+    "Перенесено с вт 29.12 на пн 28.12: Кирилл хочет игры про Новый год ближе к празднику. Чистая игра этой игры — ср 30.12.",
+    "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим. Текст поста LinkedIn к ролику есть на странице превью, если решите выложить его в другой день.",
+    "Правда о продукте: пороги и добавка — из игры (полный подарок от 65, мини от 50, пробник от 35); игра не видит корзину и всем предлагает одну добавку, поэтому корзина в сюжете близко к порогу. Корзина нарисована под сюжет, суммы без валюты.",
+    "Раньше (24.11): по просьбе Кирилла поставлено заранее, даты уточним. New Year 2 с плашками. Игру делаем."
+   ],
+   "noLinkedIn": true,
+   "expertPost": {
+    "title": "Все наши игры из Альманаха со ссылками на них"
+   },
+   "shortsTitle": "A free gift from 65: how a holiday mystery box nudged one basket from 52 to 70",
+   "hook": "The game starts inside the cart, each prize needs a minimum basket, and one tip from the game pushes the order past it.",
+   "body": "This customer had 52 in the cart, unwrapped the big prize that needs 65, followed the tip and added an 18 mug, then paid 70 with the coffee thrown in. Demo numbers; the floors and the tip are exactly what the game does.",
+   "tag": "#averageordervalue"
+  },
+  {
+   "id": "2026-12-28-IG-NY-PURE",
+   "date": "2026-12-28",
+   "kind": "reel",
+   "format": "pure",
+   "video": "NY-PURE",
+   "platforms": [
+    "ig"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: перезалив только в Instagram @alex_playmar. 16.12 ролик не вышел в Instagram: аккаунт требовал верификацию, в Meta Business Suite «Не удалось опубликовать». На остальных площадках он уже вышел, туда не выкладываем.",
+    "Подписи — те же, что в его основной карточке."
+   ],
+   "shortsTitle": "Light Up Midnight: tap the fireworks as the rings close and hit 3,012 points by 00:00",
+   "hook": "A countdown game for the last night of the year: tap each firework the moment its ring closes, chain them into combos, and catch the golden one.",
+   "body": "The final 10 seconds score double and end with a midnight finale. Above 2,000 points the prize is a 250 g bag of coffee added to the order, above 1,200 an 80 g bag, below that a tasting sachet trio. The code appears after an email.",
+   "tag": "#happynewyear"
+  },
+  {
+   "id": "2026-12-28-CQ-PURE",
+   "date": "2026-12-29",
+   "kind": "reel",
+   "format": "pure",
+   "video": "CQ-PURE",
+   "platforms": [
+    "yt",
+    "ig",
+    "fb",
+    "tt",
+    "tta"
+   ],
+   "notes": [
+    "19.12: по просьбе Кирилла: Which Movie Genre Are You?, чистая игра (Shorts 43, CQ-PURE, 19,4 с, без склеек): билет → шесть вопросов с картинками → занавес → «Your movie genre is Sci-Fi», 250 бонусных баллов, CINEMA-PLAY → Copy. Подписи — с его страницы превью; LinkedIn по желанию, текста нет.",
+    "Перенесено с пн 28.12 (День кино) на вт 29.12: в пн 28 — New Year 2 с плашками. Версия с плашками вышла вт 22.12.",
+    "Раньше (24.11): по просьбе Кирилла поставлено заранее, даты уточним. Movie Day Quiz, чистая игра, в сам Международный день кино. Игру делаем."
+   ],
+   "optional": [
+    "li"
+   ],
+   "shortsTitle": "Which movie genre are you? Six picture questions for cinema's birthday and a ticket for everyone",
+   "hook": "A movie-night quiz: pick a seat, a snack, a soundtrack and an ending, then the curtain opens on your genre.",
+   "body": "All four genres win the same 250 points with one code, plus a movie-night pick to shop. December 28 marks the first paid film show, Paris, 1895.",
+   "tag": "#movienight"
+  },
+  {
+   "id": "2026-12-23-NY2-PURE",
+   "date": "2026-12-30",
    "kind": "reel",
    "format": "pure",
    "video": "NY2-PURE",
@@ -1611,49 +1881,14 @@
     "li"
    ],
    "notes": [
-    "24.11: по просьбе Кирилла поставлено заранее, даты уточним. New Year 2, чистая игра: вторая игра про Новый год. Игру делаем.",
-    "С плашками эта игра выйдет вт 29.12."
-   ]
-  },
-  {
-   "id": "2026-12-28-CQ-PURE",
-   "date": "2026-12-28",
-   "kind": "reel",
-   "format": "pure",
-   "video": "CQ-PURE",
-   "platforms": [
-    "yt",
-    "ig",
-    "fb",
-    "tt",
-    "tta"
+    "19.12: по просьбе Кирилла: Santa's Presents, чистая игра (Shorts 40, NY2-PURE, 17,6 с, без склеек): письмо Санты → Shuffle → выбор подарка → полночь, Midnight Blend 250 g → NYE-TOP, Min. order 65 → Copy. Подписи — с его страницы превью.",
+    "Перенесено со ср 23.12 на ср 30.12: Кирилл хочет игры про Новый год ближе к празднику. Среда — ролик недели в LinkedIn (по желанию, текста поста нет). Версия с плашками — пн 28.12.",
+    "Раньше (24.11): по просьбе Кирилла поставлено заранее, даты уточним. New Year 2, чистая игра: вторая игра про Новый год. Игру делаем."
    ],
-   "notes": [
-    "24.11: по просьбе Кирилла поставлено заранее, даты уточним. Movie Day Quiz, чистая игра, в сам Международный день кино. Игру делаем.",
-    "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим."
-   ],
-   "expertPost": {
-    "title": "Все наши игры из Альманаха со ссылками на них"
-   }
-  },
-  {
-   "id": "2026-12-29-NY2-PLATES",
-   "date": "2026-12-29",
-   "kind": "reel",
-   "format": "plates",
-   "video": "NY2-PLATES",
-   "platforms": [
-    "li",
-    "yt",
-    "ig",
-    "fb",
-    "tt",
-    "tta"
-   ],
-   "notes": [
-    "24.11: по просьбе Кирилла поставлено заранее, даты уточним. New Year 2 с плашками. Игру делаем.",
-    "Чистая игра этой игры выйдет ср 23.12."
-   ]
+   "shortsTitle": "Santa left three presents under the tree: shuffle, pick one and unwrap the big bag of coffee",
+   "hook": "New Year's party at home: three wrapped boxes trade places, you tap one, and the cuckoo clock strikes twelve.",
+   "body": "Each box hides something for your next purchase: 250 g of coffee (1 in 10), a smaller 80 g pack (3 in 10) or three tasting sachets. Every code shows how big the basket must be, and Santa's letter names one extra item that would get you there.",
+   "tag": "#newyearseve"
   }
  ],
  "rules": {
@@ -1664,6 +1899,7 @@
    "Тест нового формата «Из промпта в игру» (чт 19.11): Альманах → чат с ИИ → готовая игра, с плашками и призывом. Выкладывайте на YouTube, Instagram, Facebook и в оба TikTok; в LinkedIn — по желанию, с полным текстом поста из карточки.",
    "У каждой игры два ролика: сначала чистая игра, через одну публикацию — с плашками. Одна игра не выходит два раза подряд.",
    "С 30.11 (план Кирилла и Дмитрия на 30.11–20.12): пн чистая игра, вт с плашками, ср чистая, чт с плашками, пт неигровой ролик, сб мем в LinkedIn. На одной неделе игры не повторяются: чистая и плашки одной игры выходят в разные недели. Поэтому у New Year, Christmas 2 и Movie Day Quiz версия с плашками выходит раньше чистой.",
+   "С 21.12 (решение Кирилла 18.12): в LinkedIn пн экспертный пост, ср игровой ролик, пт неигровой ролик, сб мем; на остальных площадках — новые ролики по дням плана. Перезаливы в Instagram (21, 22, 23, 26 и 28.12) — отдельные карточки «только Instagram»: эти ролики 7–16.12 не вышли в Instagram из-за верификации аккаунта.",
    "Неигровой ролик (пятница, первый — 27.11) — не прохождение игры, а, например, оживший читшит. Выкладывается на всех площадках; в LinkedIn по желанию, как остальные ролики. У такого ролика может быть свой призыв вместо общего — он уже в подписи.",
    "Мем · LinkedIn (суббота, с 5.12) — только в LinkedIn. Мем 1 (5.12) — Change my mind из коллекции, мемы 2 и 3 (12.12 и 19.12) делает Дмитрий.",
    "Ролики выходят на YouTube, Instagram, Facebook и в TikTok (Instagram: старый аккаунт отключён Meta 19.11, с 25.11 выкладываем с нового аккаунта @alex_playmar). LinkedIn — по желанию у всех роликов (с 19.11): выложили — нажмите «Выложено в LinkedIn», решили не выкладывать — «Решил не выкладывать» во вкладке LinkedIn. У роликов с плашками для LinkedIn готов полный текст поста.",
@@ -1766,6 +2002,11 @@
    "from": "2026-12-07",
    "to": "2026-12-20",
    "text": "7–20 декабря посты заливаем в отложенные заранее. В эти дни галочка значит «залито в отложку», а не «выложено»: отмечайте, когда пост поставлен в очередь на свой день и 15:00 по Лондону. Экспертный пост LinkedIn по понедельникам тоже отмечается: вкладка «LinkedIn · пост» в карточке дня."
+  },
+  {
+   "from": "2026-12-21",
+   "to": "2026-12-30",
+   "text": "21–30 декабря посты тоже заливаем в отложенные заранее. В эти дни галочка значит «залито в отложку», а не «выложено»: отмечайте, когда пост поставлен в очередь на свой день и 15:00 по Лондону. Экспертный пост LinkedIn по понедельникам тоже отмечается: вкладка «LinkedIn · пост» в карточке дня."
   }
  ]
 }
