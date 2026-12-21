@@ -472,7 +472,10 @@
   "BD-PLATES": {
    "title": "Boxing Day · С плашками",
    "game": "BD",
-   "type": "С плашками · игра как витрина распродажи, видео делаем"
+   "type": "С плашками · игра как витрина распродажи, видео делаем",
+   "file": "videos/BD-PLATES.mp4?v=b2833d69",
+   "poster": "posters/BD-PLATES.jpg?v=b2833d69",
+   "sec": 25.0
   },
   "YEAR-CUT": {
    "title": "Игры года · Нарезка",
@@ -480,7 +483,10 @@
   },
   "CAFE-ANIM": {
    "title": "Brand game mechanics that bring customers back · Неигровой ролик",
-   "type": "Неигровой ролик · оживший читшит поста 21.12 (кофейня), видео делаем"
+   "type": "Неигровой ролик · оживший читшит поста 21.12 (кофейня), видео делаем",
+   "file": "videos/CAFE-ANIM.mp4?v=580f2ac9",
+   "poster": "posters/CAFE-ANIM.jpg?v=580f2ac9",
+   "sec": 38.0
   }
  },
  "pauses": [],
@@ -1736,9 +1742,19 @@
     "tta"
    ],
    "notes": [
-    "19.12: по просьбе Кирилла: Boxing Day Higher or Lower с плашками, сюжет «Игра как витрина распродажи» (выбран Кириллом): каждый ход показывает товар распродажи со старой ценой, за одну игру — 16 товаров, в конце корзина с перчатками из игры и кодом 20 %. Ролик делаем, подписи и пост LinkedIn появятся с ним.",
-    "Чистая игра этой игры выходит пн 21.12."
-   ]
+    "21.12: по просьбе Кирилла: Boxing Day Higher or Lower с плашками (Shorts 45, BD-PLATES, 25 с), сюжет «Игра как витрина распродажи»: витрина SPORT FOR ALL и окно игры → раунд 1, на каждой карточке старая цена → раунд 3, «20% off unlocked!», за игру 16 товаров → код BOXING-TOP → корзина с перчатками и грушей из игры, скидка 20 %. Подписи и пост LinkedIn — с его страницы превью.",
+    "Правда о продукте: корзина нарисована под сюжет, игра сама в корзину ничего не кладёт; кнопка Shop now передаёт код в ссылке. 16 товаров — число этой записи, у другого игрока будет другое. Суммы без валюты.",
+    "Чистая игра этой игры выходит пн 21.12.",
+    "Раньше (19.12): по просьбе Кирилла: Boxing Day Higher or Lower с плашками, сюжет «Игра как витрина распродажи» (выбран Кириллом): каждый ход показывает товар распродажи со старой ценой, за одну игру — 16 товаров, в конце корзина с перчатками из игры и кодом 20 %. Ролик делаем, подписи и пост LinkedIn появятся с ним."
+   ],
+   "shortsTitle": "A Boxing Day price game that doubles as a sale window: 16 deals seen in one play",
+   "hook": "Every guess in this higher or lower pop-up puts another sale item in front of the shopper, old price included.",
+   "body": "This player saw 16 products before unlocking 20% off, and the Shop now link brings the code along. Demo brand; the cart is a mock-up made for this video.",
+   "tag": "#ecommerce",
+   "linkedin": {
+    "status": "ready",
+    "text": "On a sale page, a shopper scrolls past most of the deals. In a price game, they have to look at every one.\n\nThe store in this clip is invented: a sports shop with a Boxing Day sale. The game sits inside a pop-up window and asks one question per turn: will the next price be higher or lower than this one?\n\nWhat each piece is for:\n\n1. Every card is a product. A name, a picture, the old price crossed out and the sale price. Our test player got through 16 of them in one game.\n2. Nobody walks away empty-handed. Everyone gets 10% off, 7 correct guesses give 15%, 11 give 20%.\n3. The address is asked for last. The code appears once the player leaves an email; the newsletter opt-in is a separate box they can skip.\n4. Straight to the shop. The Shop now button carries the code in its link, so nobody has to copy it.\n\nA banner shows one hero product. Here the shopper looks at sixteen and stops on each price for a second.\n\nThe limit: the game does not fill the cart. The cart at the end is our own drawing, not part of the game, and the products come up in random order, so a shopper may never see your best deal.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nIf you ran a Boxing Day sale, which products would you want every shopper to see at least once?"
+   }
   },
   {
    "id": "2026-12-25-CAFE-ANIM",
@@ -1755,9 +1771,20 @@
     "tta"
    ],
    "notes": [
-    "19.12: по ритму недели (решение Кирилла 18.12): неигровой ролик — оживший читшит экспертного поста пн 21.12 «Which brand game mechanics bring customers back» (кофейня). Ролик делаем, подписи появятся с ним.",
-    "Пятница: неигровой ролик выходит и в LinkedIn, и на остальных площадках."
-   ]
+    "21.12: по просьбе Кирилла: неигровой ролик (Shorts 46, CAFE-ANIM, 38 с): оживший читшит экспертного поста пн 21.12 «Which brand game mechanics bring customers back» (кофейня) в Стиле Playmar. Два ряда карточек открываются по одной, картинка в открытой карточке живая (очередь за бесплатным кофе, купон, штампы, «The usual?»), в конце все 6 механик, «Want both?» с примером и призыв. Подписи и пост LinkedIn — с его страницы превью.",
+    "Свой призыв вместо общего: полный разбор — в посте Alex Andro в LinkedIn (пн 21.12). Ссылку на пост можно дописать в призыв при публикации. Цифр и кейсов в ролике нет.",
+    "Пятница: неигровой ролик выходит и в LinkedIn, и на остальных площадках.",
+    "Раньше (19.12): по ритму недели (решение Кирилла 18.12): неигровой ролик — оживший читшит экспертного поста пн 21.12 «Which brand game mechanics bring customers back» (кофейня). Ролик делаем, подписи появятся с ним."
+   ],
+   "shortsTitle": "Free coffee day or stamp card? 6 brand game mechanics, sorted by who comes back",
+   "hook": "Some brand games fill the shop for one day. Others work like a loyalty card and bring the same customer back every week.",
+   "body": "Spikes: prize draw, discount wheel, a one-off seasonal game. Repeat visits: streak, collection, status. To get both, hand every prize draw entrant one stamp toward a collection along with the code.",
+   "cta": "The full breakdown: Alex Andro's post on LinkedIn",
+   "tag": "#customerloyalty",
+   "linkedin": {
+    "status": "ready",
+    "text": "Free coffee on opening day fills a café once. A loyalty card fills it every week. Brand games behave the same way, and here it is as a 38-second animation.\n\nOne day of buzz:\n- Prize draw: entrants show up for the prize and drift off once it's drawn.\n- Discount wheel: spin, copy the code, hold out until the next sale.\n- One-off holiday game: a busy week in December, then silence.\n\nRepeat visits:\n- Streak: people log in daily so the counter doesn't reset.\n- Collection: each purchase fills one more slot, and an unfinished set pulls them back.\n- Status: like a barista who knows your order. Levels and perks grow, and switching brands means starting over.\n\nYou don't have to pick one. Give each prize draw entrant a promo code and the opening stamp on a collection card.\n\nThe whole cheat sheet is in my post from Monday."
+   }
   },
   {
    "id": "2026-12-26-MEME",
