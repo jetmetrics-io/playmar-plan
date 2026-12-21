@@ -479,7 +479,10 @@
   },
   "YEAR-CUT": {
    "title": "Игры года · Нарезка",
-   "type": "Нарезка всех наших игр года · видео делаем"
+   "type": "Нарезка всех 23 игр года: сетка 3 × 2, 4 сцены по 6 с, 4:5, без звука",
+   "file": "videos/YEAR-CUT.mp4?v=09476528",
+   "poster": "posters/YEAR-CUT.jpg?v=09476528",
+   "sec": 24.0
   },
   "CAFE-ANIM": {
    "title": "Brand game mechanics that bring customers back · Неигровой ролик",
@@ -1695,7 +1698,6 @@
    "format": "nongame",
    "video": "YEAR-CUT",
    "platforms": [
-    "li",
     "yt",
     "ig",
     "fb",
@@ -1703,10 +1705,33 @@
     "tta"
    ],
    "notes": [
+    "21.12: по решению Кирилла нарезка стала визуалом экспертного поста LinkedIn пн 28.12 (витрина всех 23 игр), поэтому LinkedIn из этой карточки убран: в LinkedIn в среду выходит NY2-PLATES, отдельная карточка этого дня.",
+    "Ролик готов: 24 с, 1080 × 1350 (4:5), без звука. Четыре сцены по шесть игр, в конце плитка «Play all 23 · games.playmar.io/library · Link in the post».",
     "19.12: по просьбе Кирилла: нарезка всех наших игр года (сетка, как в ролике games_library_grid). Ролик делаем, подписи появятся с ним.",
     "Среда: в LinkedIn — ролик недели.",
     "Раньше (18.12) нарезка стояла на ср 30.12; 19.12 Кирилл поставил на 30.12 чистую игру New Year 2, ближе к празднику."
-   ]
+   ],
+   "condition": "Подписей для YouTube, Instagram, Facebook и TikTok пока нет, и не решено, выходит ли нарезка там 23.12: ролик 4:5, а не 9:16, и в конце «Link in the post». Ждём решения Кирилла."
+  },
+  {
+   "id": "2026-12-23-LI-NY2-PLATES",
+   "date": "2026-12-23",
+   "kind": "reel",
+   "format": "plates",
+   "video": "NY2-PLATES",
+   "platforms": [
+    "li"
+   ],
+   "notes": [
+    "21.12: по просьбе Кирилла: ролик недели в LinkedIn в среду — Santa's Presents с плашками (Shorts 41, NY2-PLATES, 25 с). Текст поста LinkedIn — с его страницы превью.",
+    "Только LinkedIn: на остальных площадках этот ролик выходит пн 28.12 (своя карточка), а в LinkedIn 28.12 — экспертный пост с нарезкой игр года.",
+    "LinkedIn у роликов по желанию, поэтому в общем виде эта карточка может выглядеть отмеченной. Проверяйте её по фильтру LinkedIn."
+   ],
+   "hook": "The game starts inside the cart, each prize needs a minimum basket, and one tip from the game pushes the order past it.",
+   "linkedin": {
+    "status": "ready",
+    "text": "A free gift is the easiest offer to say yes to, and the easiest one to lose money on.\n\nSo a demo coffee brand we built ties every gift to a basket size, and lets Santa break the news.\n\nHere's how the New Year game works:\n\n1. A banner sits inside the cart. Santa's three parcels shuffle under the tree, and the shopper picks one.\n2. Every parcel holds a prize: the big 250 g bag (10%), a small bag (30%) or a sample (60%).\n3. The floor is printed beside the code: the big bag from 65, the small one from 50, the sample from 35.\n4. If the cart falls short, Santa's letter recommends one item that covers the shortfall.\n\nIn the clip the basket was 52 and the prize needed 65. The shopper took an 18 mug and paid 70, coffee bag included.\n\nWhy a gift with a floor beats a flat discount here: the gift costs the same whatever the cart, but it only ships with an order big enough to carry it. And everyone can read the odds up front, so nobody feels tricked.\n\nHonest limits: it's a demo with made-up numbers. The game doesn't read the real cart, so every player sees the same recommendation; with a cart API it could pick the cheapest item for each cart. The codes are placeholders.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nIf you ran this in your shop, where would the floor for a free gift sit?"
+   }
   },
   {
    "id": "2026-12-23-IG-BUYERS-ANIM",
@@ -1832,6 +1857,9 @@
     "tta"
    ],
    "notes": [
+    "21.12: по решению Кирилла визуал экспертного поста — ролик YEAR-CUT (нарезка 23 игр, 24 с, 4:5): файл — в карточке ср 23.12 «Игры года · Нарезка» и на странице превью. В посте одна ссылка — на витрину games.playmar.io/library.",
+    "До публикации нужно снова открыть игру Neon City на витрине (сейчас она закрыта по дате), иначе фраза «Each one is playable» в посте неточна.",
+    "21.12: пост LinkedIn к ролику NY2-PLATES выходит ср 23.12, отдельная карточка «только LinkedIn».",
     "19.12: по просьбе Кирилла: Santa's Presents с плашками (Shorts 41, NY2-PLATES, 25 с), сюжет «Подарок, который растит корзину»: корзина 52 → игра из корзины → полный подарок от 65 → добавка Fireside Mug 18 → корзина 70, подарок Free. Подписи — с его страницы превью.",
     "Перенесено с вт 29.12 на пн 28.12: Кирилл хочет игры про Новый год ближе к празднику. Чистая игра этой игры — ср 30.12.",
     "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим. Текст поста LinkedIn к ролику есть на странице превью, если решите выложить его в другой день.",
@@ -1840,7 +1868,9 @@
    ],
    "noLinkedIn": true,
    "expertPost": {
-    "title": "Все наши игры из Альманаха со ссылками на них"
+    "title": "23 brand games for 20 occasions, all on one page",
+    "preview": "https://claude.ai/artifact/1ivas4yakycjDDLqyeW1BV#year-cut",
+    "text": "We covered 20 occasions this year with 23 brand games.\nIf your 2027 CRM marketing plan is still \"email + banner\", take a look here.\n\nOn a holiday, your audience's attention is already there. A branded game gives people something to do with it, and gives the brand an email, a visit or even an order.\n\nI just put all 23 games on one page. Each one is playable on phone and desktop, no sign-up. The brands are made up for these demos.\n\nWhat's inside:\n\n→ September and October: 9 games, from NFL Kickoff to Halloween\n→ November: 6 games, from Día de Muertos to Black Friday\n→ December: 8 games, from Tea Day to New Year's Eve\n\nInterestingly, 6 mechanics showed up twice, so they carried 12 of the 23 games:\n\n→ Memory: NFL Kickoff, Día de Muertos\n→ Mystery box: Black Friday, New Year's Eve\n→ Personality quiz: Coffee Day, Cinema Day\n→ Build & share: Halloween, Ugly Sweater Day\n→ Packing puzzle: Tourism Day, Thanksgiving\n→ Tap the fireworks: Bonfire Night, New Year's Eve\n\nSo for 2027 you don't need 20 new ideas. You need a few mechanics your customers enjoy, and a new costume for each date.\n\nAll 23 games on one page:\n→ https://games.playmar.io/library/\n\nWhich date in your 2027 calendar still gets only an email and a banner?"
    },
    "shortsTitle": "A free gift from 65: how a holiday mystery box nudged one basket from 52 to 70",
    "hook": "The game starts inside the cart, each prize needs a minimum basket, and one tip from the game pushes the order past it.",
