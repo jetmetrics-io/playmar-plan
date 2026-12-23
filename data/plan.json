@@ -1692,12 +1692,13 @@
    "tag": "#winback"
   },
   {
-   "id": "2026-12-23-YEAR-CUT",
+   "id": "2026-12-23-LI-NY2-PLATES",
    "date": "2026-12-23",
    "kind": "reel",
-   "format": "nongame",
-   "video": "YEAR-CUT",
+   "format": "plates",
+   "video": "NY2-PLATES",
    "platforms": [
+    "li",
     "yt",
     "ig",
     "fb",
@@ -1705,38 +1706,19 @@
     "tta"
    ],
    "notes": [
-    "21.12: по решению Кирилла нарезка стала визуалом экспертного поста LinkedIn пн 28.12 (витрина всех 23 игр), поэтому LinkedIn из этой карточки убран: в LinkedIn в среду выходит NY2-PLATES, отдельная карточка этого дня.",
-    "21.12: Кирилл решил выложить нарезку на остальных площадках как есть (4:5). Ссылку на витрину в подписях не даём.",
-    "Ролик готов: 24 с, 1080 × 1350 (4:5), без звука. Четыре сцены по шесть игр, в конце плитка «Play all 23 · games.playmar.io/library · Link in the post».",
-    "19.12: по просьбе Кирилла: нарезка всех наших игр года (сетка, как в ролике games_library_grid). Ролик делаем, подписи появятся с ним.",
-    "Среда: в LinkedIn — ролик недели.",
-    "Раньше (18.12) нарезка стояла на ср 30.12; 19.12 Кирилл поставил на 30.12 чистую игру New Year 2, ближе к празднику."
-   ],
-   "copyStatus": "draft",
-   "shortsTitle": "23 brand games we built for 20 occasions in 2026, from NFL Kickoff to New Year's Eve",
-   "hook": "One year, 20 occasions, 23 brand games: every game we built from September to New Year's Eve in 24 seconds.",
-   "body": "Six mechanics showed up twice: memory, mystery box, personality quiz, build and share, packing puzzle and tap the fireworks. Every game runs on phone and desktop with no sign-up. The brands are made up for the demos.",
-   "tag": "#holidaymarketing"
-  },
-  {
-   "id": "2026-12-23-LI-NY2-PLATES",
-   "date": "2026-12-23",
-   "kind": "reel",
-   "format": "plates",
-   "video": "NY2-PLATES",
-   "platforms": [
-    "li"
-   ],
-   "notes": [
+    "23.12: по решению Кирилла NY2-PLATES выходит сегодня на всех площадках (раньше на YouTube, Instagram, Facebook и TikTok стоял пн 28.12), а нарезка игр года перенесена на пн 28.12, в один день с постом LinkedIn про все игры. Подписи — с его страницы превью.",
     "21.12: по просьбе Кирилла: ролик недели в LinkedIn в среду — Santa's Presents с плашками (Shorts 41, NY2-PLATES, 25 с). Текст поста LinkedIn — с его страницы превью.",
-    "Только LinkedIn: на остальных площадках этот ролик выходит пн 28.12 (своя карточка), а в LinkedIn 28.12 — экспертный пост с нарезкой игр года.",
-    "LinkedIn у роликов по желанию, поэтому в общем виде эта карточка может выглядеть отмеченной. Проверяйте её по фильтру LinkedIn."
+    "19.12: по просьбе Кирилла: Santa's Presents с плашками (Shorts 41, NY2-PLATES, 25 с), сюжет «Подарок, который растит корзину»: корзина 52 → игра из корзины → полный подарок от 65 → добавка Fireside Mug 18 → корзина 70, подарок Free. Подписи — с его страницы превью.",
+    "Правда о продукте: пороги и добавка — из игры (полный подарок от 65, мини от 50, пробник от 35); игра не видит корзину и всем предлагает одну добавку, поэтому корзина в сюжете близко к порогу. Корзина нарисована под сюжет, суммы без валюты."
    ],
    "hook": "The game starts inside the cart, each prize needs a minimum basket, and one tip from the game pushes the order past it.",
    "linkedin": {
     "status": "ready",
     "text": "A free gift is the easiest offer to say yes to, and the easiest one to lose money on.\n\nSo a demo coffee brand we built ties every gift to a basket size, and lets Santa break the news.\n\nHere's how the New Year game works:\n\n1. A banner sits inside the cart. Santa's three parcels shuffle under the tree, and the shopper picks one.\n2. Every parcel holds a prize: the big 250 g bag (10%), a small bag (30%) or a sample (60%).\n3. The floor is printed beside the code: the big bag from 65, the small one from 50, the sample from 35.\n4. If the cart falls short, Santa's letter recommends one item that covers the shortfall.\n\nIn the clip the basket was 52 and the prize needed 65. The shopper took an 18 mug and paid 70, coffee bag included.\n\nWhy a gift with a floor beats a flat discount here: the gift costs the same whatever the cart, but it only ships with an order big enough to carry it. And everyone can read the odds up front, so nobody feels tricked.\n\nHonest limits: it's a demo with made-up numbers. The game doesn't read the real cart, so every player sees the same recommendation; with a cart API it could pick the cheapest item for each cart. The codes are placeholders.\n\nYou can build your own with AI, free. The almanac is in my Featured section.\n\nIf you ran this in your shop, where would the floor for a free gift sit?"
-   }
+   },
+   "shortsTitle": "A free gift from 65: how a holiday mystery box nudged one basket from 52 to 70",
+   "body": "This customer had 52 in the cart, unwrapped the big prize that needs 65, followed the tip and added an 18 mug, then paid 70 with the coffee thrown in. Demo numbers; the floors and the tip are exactly what the game does.",
+   "tag": "#averageordervalue"
   },
   {
    "id": "2026-12-23-IG-BUYERS-ANIM",
@@ -1849,11 +1831,11 @@
    "tag": "#newyearseve"
   },
   {
-   "id": "2026-12-29-NY2-PLATES",
+   "id": "2026-12-23-YEAR-CUT",
    "date": "2026-12-28",
    "kind": "reel",
-   "format": "plates",
-   "video": "NY2-PLATES",
+   "format": "nongame",
+   "video": "YEAR-CUT",
    "platforms": [
     "yt",
     "ig",
@@ -1862,24 +1844,24 @@
     "tta"
    ],
    "notes": [
-    "21.12: по решению Кирилла визуал экспертного поста — ролик YEAR-CUT (нарезка 23 игр, 24 с, 4:5): файл — в карточке ср 23.12 «Игры года · Нарезка» и на странице превью. В посте одна ссылка — на витрину games.playmar.io/library.",
-    "21.12: пост LinkedIn к ролику NY2-PLATES выходит ср 23.12, отдельная карточка «только LinkedIn».",
-    "19.12: по просьбе Кирилла: Santa's Presents с плашками (Shorts 41, NY2-PLATES, 25 с), сюжет «Подарок, который растит корзину»: корзина 52 → игра из корзины → полный подарок от 65 → добавка Fireside Mug 18 → корзина 70, подарок Free. Подписи — с его страницы превью.",
-    "Перенесено с вт 29.12 на пн 28.12: Кирилл хочет игры про Новый год ближе к празднику. Чистая игра этой игры — ср 30.12.",
-    "Понедельник: в LinkedIn экспертный пост Алекса, ролик туда не ставим. Текст поста LinkedIn к ролику есть на странице превью, если решите выложить его в другой день.",
-    "Правда о продукте: пороги и добавка — из игры (полный подарок от 65, мини от 50, пробник от 35); игра не видит корзину и всем предлагает одну добавку, поэтому корзина в сюжете близко к порогу. Корзина нарисована под сюжет, суммы без валюты.",
-    "Раньше (24.11): по просьбе Кирилла поставлено заранее, даты уточним. New Year 2 с плашками. Игру делаем."
+    "23.12: по решению Кирилла нарезка перенесена со ср 23.12 на пн 28.12: в LinkedIn в этот день экспертный пост про все 23 игры с этим роликом, на остальных площадках — сам ролик. NY2-PLATES, который стоял тут на остальных площадках, вышел ср 23.12.",
+    "21.12: по решению Кирилла нарезка стала визуалом экспертного поста LinkedIn пн 28.12 (витрина всех 23 игр), поэтому LinkedIn из этой карточки убран: в LinkedIn в среду выходит NY2-PLATES, отдельная карточка этого дня.",
+    "21.12: Кирилл решил выложить нарезку на остальных площадках как есть (4:5). Ссылку на витрину в подписях не даём.",
+    "Ролик готов: 24 с, 1080 × 1350 (4:5), без звука. Четыре сцены по шесть игр, в конце плитка «Play all 23 · games.playmar.io/library · Link in the post».",
+    "19.12: по просьбе Кирилла: нарезка всех наших игр года (сетка, как в ролике games_library_grid). Ролик делаем, подписи появятся с ним.",
+    "Среда: в LinkedIn — ролик недели.",
+    "Раньше (18.12) нарезка стояла на ср 30.12; 19.12 Кирилл поставил на 30.12 чистую игру New Year 2, ближе к празднику."
    ],
-   "noLinkedIn": true,
+   "copyStatus": "draft",
+   "shortsTitle": "23 brand games we built for 20 occasions in 2026, from NFL Kickoff to New Year's Eve",
+   "hook": "One year, 20 occasions, 23 brand games: every game we built from September to New Year's Eve in 24 seconds.",
+   "body": "Six mechanics showed up twice: memory, mystery box, personality quiz, build and share, packing puzzle and tap the fireworks. Every game runs on phone and desktop with no sign-up. The brands are made up for the demos.",
+   "tag": "#holidaymarketing",
    "expertPost": {
     "title": "23 brand games for 20 occasions, all on one page",
     "preview": "https://claude.ai/artifact/1ivas4yakycjDDLqyeW1BV#year-cut",
     "text": "We covered 20 occasions this year with 23 brand games.\nIf your 2027 CRM marketing plan is still \"email + banner\", take a look here.\n\nOn a holiday, your audience's attention is already there. A branded game gives people something to do with it, and gives the brand an email, a visit or even an order.\n\nI just put all 23 games on one page. Each one is playable on phone and desktop, no sign-up. The brands are made up for these demos.\n\nWhat's inside:\n\n→ September and October: 9 games, from NFL Kickoff to Halloween\n→ November: 6 games, from Día de Muertos to Black Friday\n→ December: 8 games, from Tea Day to New Year's Eve\n\nInterestingly, 6 mechanics showed up twice, so they carried 12 of the 23 games:\n\n→ Memory: NFL Kickoff, Día de Muertos\n→ Mystery box: Black Friday, New Year's Eve\n→ Personality quiz: Coffee Day, Cinema Day\n→ Build & share: Halloween, Ugly Sweater Day\n→ Packing puzzle: Tourism Day, Thanksgiving\n→ Tap the fireworks: Bonfire Night, New Year's Eve\n\nSo for 2027 you don't need 20 new ideas. You need a few mechanics your customers enjoy, and a new costume for each date.\n\nAll 23 games on one page:\n→ https://games.playmar.io/library/\n\nWhich date in your 2027 calendar still gets only an email and a banner?"
-   },
-   "shortsTitle": "A free gift from 65: how a holiday mystery box nudged one basket from 52 to 70",
-   "hook": "The game starts inside the cart, each prize needs a minimum basket, and one tip from the game pushes the order past it.",
-   "body": "This customer had 52 in the cart, unwrapped the big prize that needs 65, followed the tip and added an 18 mug, then paid 70 with the coffee thrown in. Demo numbers; the floors and the tip are exactly what the game does.",
-   "tag": "#averageordervalue"
+   }
   },
   {
    "id": "2026-12-28-IG-NY-PURE",
